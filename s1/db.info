@@ -1,0 +1,19 @@
+{'student_db_connection': {'dbname': 'playground_sp1_20261126_048d94b619',
+                           'host': 'rc1d-jsc9trtbcbqaj8lu.mdb.yandexcloud.net',
+                           'password': '4edf2e352d0e45c889ea0f74b19558b3',
+                           'port': 6432,
+                           'user': 'de_sp1_20261126_048d94b619'}}
+
+
+
+
+
+
+	(regexp_split_to_array(craftsman_name, '\s+'))[1] as craftsman_name
+	, (regexp_split_to_array(craftsman_name, '\s+'))[2] as craftsman_surname
+	, (regexp_match(craftsman_address, '\d+'))[1] as craftsman_address_building
+	, (regexp_match(craftsman_address, '[a-zA-Z]+[a-zA-Z\s]+'))[1] as craftsman_address_street
+	, (regexp_split_to_array(customer_name, '\s+'))[1] as customer_name
+	, (regexp_split_to_array(customer_name, '\s+'))[2] as customer_surname
+	, (regexp_match(customer_address, '\d+'))[1] as customer_address_building
+	, (regexp_match(customer_address, '[a-zA-Z]+[a-zA-Z\s]+'))[1] as customer_address_street
