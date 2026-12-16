@@ -15,29 +15,11 @@ CREATE TABLE IF NOT EXISTS public.application_users_dm (
     CONSTRAINT application_users_dm_pk PRIMARY KEY (id)
 );
 
+DROP TABLE IF EXISTS dwh.load_dates_craftsman_report_datamart;
 
-Попробуйте переписать SQL-запрос в запрос в форме CTE.
-Старый запрос:
+CREATE TABLE IF NOT EXISTS dwh.load_dates_craftsman_report_datamart (
+    id              bigint GENERATED ALWAYS as IDENTITY,
+    load_dttm       date not null,
+    CONSTRAINT      load_dates_craftsman_report_datamart_pk PRIMARY KEY (id)
+);
 
-SELECT AVG(B.salary) as avg_salary,
-    B.department as department
-FROM personal_data AS A 
-INNER JOIN hr_data AS B ON A.employee_id = B.employee_id
-WHERE A.age < 35 AND B.work_experience < 5
-GROUP BY B.department; 
-
-Разделите этот запрос на три части:
-
-    Первая часть получает информацию только из таблицы hr_data с учётом опыта работы (work_experience).
-    Вторая часть получает информацию только из таблицы personal_data с учётом возраста (age).
-    Третья часть объединяет данные из двух предыдущих и выдаёт результат группировки по отделам (department) и агрегации среднего по зарплате (salary).
-
-    WITH 
-hr AS (
--- первая часть получает информацию только из таблицы hr_data с учётом опыта работы (work_experience)
-), 
-personal AS (
--- вторая часть получает информацию только из таблицы personal_data с учётом возраста (age)
-)
--- третья часть объединяет данные из двух предыдущих и выдаёт результат группировки по отделам (department) и агрегации среднего по зарплате (salary)
-;
