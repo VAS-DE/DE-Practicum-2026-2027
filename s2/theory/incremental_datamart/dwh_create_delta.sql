@@ -23,6 +23,3 @@ CREATE TABLE IF NOT EXISTS dwh.dwh_update_delta AS (
     WHERE exist_craftsman_id !=craftsman_id
 
 );
-
-
--- SELECT * FROM dwh.dwh_update_delta;

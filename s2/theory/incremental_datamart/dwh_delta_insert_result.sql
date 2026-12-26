@@ -75,5 +75,3 @@ CREATE TABLE IF NOT EXISTS dwh.dwh_delta_insert_result AS (
                                         ) AS T3 ON T2.craftsman_id = T3.craftsman_id
                                         ) AS T4 WHERE T4.rank_count_product = 1 ORDER BY report_period 
 );
-
--- SELECT * FROM dwh.dwh_delta_insert_result;

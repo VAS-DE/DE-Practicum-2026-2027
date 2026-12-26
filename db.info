@@ -18,5 +18,6 @@
 	, (regexp_match(customer_address, '\d+'))[1] as customer_address_building
 	, (regexp_match(customer_address, '[a-zA-Z]+[a-zA-Z\s]+'))[1] as customer_address_street
 
-	docker compose up -d metabase
-	http://127.0.0.1:7011
+docker compose up -d metabase
+http://127.0.0.1:7011
+docker run -d -p 3334:3000 --name=de-metabase metabase/metabase:v0.41.6

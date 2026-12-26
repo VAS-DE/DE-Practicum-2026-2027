@@ -75,9 +75,9 @@ join source3.craft_market_craftsmans cmrf on cmo.craftsman_id = cmrf.craftsman_i
 join source3.craft_market_customers cmc on cmo.customer_id = cmc.customer_id ),
 t_sou as (
 select * from sou1
-union all
+union 
 select * from sou2
-union all
+union 
 select * from sou3)
 
 select 
