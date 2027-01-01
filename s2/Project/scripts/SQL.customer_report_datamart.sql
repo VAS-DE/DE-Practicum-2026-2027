@@ -66,22 +66,7 @@ dwh_delta AS (
 ),
 dwh_update_delta AS (
 	SELECT 	
-			customer_id,
-			customer_name,
-			customer_address,
-			customer_birthday,
-			customer_email,
-			order_id,
-			product_id,
-			product_price,
-			product_type,
-			diff_order_date, 
-			order_status,
-			report_period,
-			exist_customer_id,
-			craftsman_load_dttm,
-			customers_load_dttm,
-			products_load_dttm
+		exist_customer_id,
 	FROM dwh_delta dd 
     WHERE exist_customer_id IS NOT NULL
 ),

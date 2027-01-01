@@ -1,0 +1,24 @@
+Параметры подключения:
+{'student_db_connection': {'dbname': 'playground_etl_20261223_12c32b861d',
+                           'host': 'rc1d-lrnjl47orhgcgfb9.mdb.yandexcloud.net',
+                           'password': '5144b4150814491f9268d6bafd6b0247',
+                           'port': 6432,
+                           'user': 'de_etl_20261223_12c32b861d'}}
+
+
+Графический интерфейс Airflow располагается по адресу: localhost:7001. Креды для Airflow:
+    логин — airflow
+    пароль — airflow
+
+	В спринте используется версия Python 3.12. С помощью этого списка вы можете проверить, что у вас установлены все необходимые Python-модули:
+
+    pydantic;
+    pytest;
+    psycopg;
+    requests.
+
+    docker compose up -d --build
+
+https://github.com/laevsti/practicum_de_sprint_3_ETL_airflow
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC3ZdUHAKWvNxmT5QEjni74jMYRcMjfCAGUDErrdamrqrvIF8//uhMDXKSSkVUq07CaBB6f9Lq4T6Ug1oOWYwyo4CwwBzKCRGnjqQITo5Y+Y5zhS38zHO8txJp3ck4gDEIRu0osUteccckfc9vVSddC4QoP16Kvjx17UOhWaoOgNZ/2m5I0v/b6oaz0n/g391p0y24j1KCwCYIYN9M/mGWYn5O/2ZKUyFA/YqWyoxeAT0G0AVB+D9gEHI6pAfVusjkalsjApCmbcXfJr02naBNaiz0tfP6hIFaGf5LUfZ/Ch0Gl0cy8jigsrMSdkUspskE/RRHtnfYLbwe0ex6f+7fJKedUHjF2ryRxLFNl6rUGRKMcVJQ21YnbgikitjxlXa1/9RU2U3Pv8jD+8xjZrF8siwdaeutCIiGR8TjwcENLxG9rEF2V7lgKd6npHxw5TVgVf5SB4OBOVavCb+/ttgB2Czg/ezP4WArV0YoqgApjcCDWUqBUP0XBwyzCRTBR5ztIuaauDZ+o7kYSCOiE/ZOcCncAjUFqq1nwvlKbeDiaalJck2JlOs9yyXpjwKLmwXEbhGemXF9JAfKttuf5jzSy9b2/QoqmDyQJrcY9doWCl3s15ZL3TUermRdBtLYPu3hma1obiDJk4f25El+kk+t9OGTjau4eNcpCPXHKaAlyxw==
+

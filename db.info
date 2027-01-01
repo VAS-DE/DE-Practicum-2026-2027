@@ -21,3 +21,22 @@
 docker compose up -d metabase
 http://127.0.0.1:7011
 docker run -d -p 3334:3000 --name=de-metabase metabase/metabase:v0.41.6
+
+
+Графический интерфейс Airflow располагается по адресу: localhost:7001. Креды для Airflow:
+    логин — airflow
+    пароль — airflow
+    
+Параметры подключения:
+{'student_db_connection': {'dbname': 'playground_etl_20261223_12c32b861d',
+                           'host': 'rc1d-lrnjl47orhgcgfb9.mdb.yandexcloud.net',
+                           'password': '5144b4150814491f9268d6bafd6b0247',
+                           'port': 6432,
+                           'user': 'de_etl_20261223_12c32b861d'}}
+
+	В спринте используется версия Python 3.12. С помощью этого списка вы можете проверить, что у вас установлены все необходимые Python-модули:
+
+    pydantic;
+    pytest;
+    psycopg;
+    requests.
